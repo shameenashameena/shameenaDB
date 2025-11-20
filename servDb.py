@@ -6,7 +6,7 @@ import os
 from bson import ObjectId
 load_dotenv()
  
-CONN_STRING = os.getenv("MONGO_URI")
+CONN_STRING = os.getenv("COSMOS_URI")
 DB_NAME = os.getenv("dbName")
 COLL_NAME = os.getenv("COLLECTION")
  
